@@ -1,0 +1,14 @@
+{
+  "root": true,
+  "project": {
+    "name": "sanity-template"
+  },
+  "api": {
+    "projectId": "",
+    "dataset": "production"
+  },
+  "plugins": [
+    "@sanity/desk-tool",
+    "@sanity/studio"
+  ]
+}
